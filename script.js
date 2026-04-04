@@ -1,10 +1,10 @@
 // ===== Typing Animation =====
 const typingText = document.getElementById('typingText');
 const phrases = [
-    'Full Stack Developer',
-    'UI/UX Enthusiast',
-    'Problem Solver',
-    'Creative Coder'
+    'IT Engineering Student',
+    'RPA Developer',
+    'Web Developer',
+    'Problem Solver'
 ];
 
 let phraseIndex = 0;
